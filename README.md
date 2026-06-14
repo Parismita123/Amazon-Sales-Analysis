@@ -1,2 +1,2 @@
 # Amazon-Sales-Analysis
-SQL Data Analytics analyzing Amazon sales transactions and customer behavior
+SQL analytics project exploring sales performance, customer behavior, product trends, and revenue insights using Amazon sales transaction data.
